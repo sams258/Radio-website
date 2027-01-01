@@ -5,7 +5,15 @@ export const radioStations = [
     name: "LBI Radio - Lebanon",
     logo: "/images/lbi-radio-logo-1.png",
     liveStreamUrl: "https://live.lbiradio.com/listen/station_1/1?type=http&amp;nocache=91",
-    description: "This is LBI Radio - Lebanon, playing Arabic hits.",
+    pageTitle: "LBI Radio Lebanon | Listen Live to Arabic and Lebanese Hits",
+    description:
+      "Listen live to LBI Radio from Beirut, Lebanon. We’ve played Arabic and Lebanese hits since August 2011. Press Play to listen in your browser.",
+    socialImage: {
+      url: "/og-image.jpg",
+      width: 1200,
+      height: 630,
+      alt: "LBI Radio logo",
+    },
     username: "lbigroup",
     server: "andromeda",
   },
