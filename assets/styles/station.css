@@ -65,3 +65,33 @@
   width: 100%;
   border-radius: 10px;
 }
+
+/* Shown only when the stream is slow, dropped or unavailable */
+.station-details .player-message {
+  margin: 12px 0 8px;
+}
+
+.player-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+}
+
+.player-actions button {
+  min-height: 44px;
+  padding: 0 20px;
+  border: 0;
+  border-radius: 10px;
+  background-color: #003366;
+  color: #fff;
+  font: inherit;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.player-actions a {
+  color: #2d4f7c;
+  padding: 12px 0;
+}

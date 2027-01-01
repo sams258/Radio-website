@@ -36,18 +36,15 @@ const AboutPage = () => {
         station caters to a wide audience, providing a mix of contemporary and
         classic Arabic songs, as well as other international genres. The
         station's tagline, "We speak your language," reflects its commitment to
-        connecting with listeners through music and cultural programming, making
-        it a go-to source for Arabic music lovers both in Lebanon and around the
-        world.
+        connecting with listeners through music, making it a go-to source for
+        Arabic music lovers both in Lebanon and around the world.
       </p>
       <p>
-        LBI Radio also features a variety of cultural content, making it a
-        well-rounded station for those interested in Lebanese and broader Middle
-        Eastern culture. The station can be accessed easily online through
-        various streaming platforms, ensuring that listeners can tune in from
-        anywhere, whether they are on a computer, tablet, or mobile device. LBI
-        Radio's wide appeal and accessibility have helped it carve out a
-        significant niche in the region's online radio landscape.
+        The station can be accessed easily online through various streaming
+        platforms, ensuring that listeners can tune in from anywhere, whether
+        they are on a computer, tablet, or mobile device. LBI Radio's wide
+        appeal and accessibility have helped it carve out a significant niche in
+        the region's online radio landscape.
       </p>
       <p>
         In addition to LBI Radio, the LBI Group operates several other
